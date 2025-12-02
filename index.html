@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti 💗</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #000; /* FONDO NEGRO */
+      font-family: "Georgia", serif;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* ======== COMETAS ======== */
+    .comet {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      filter: drop-shadow(0 0 8px white);
+      animation: fly 3s linear infinite;
+      opacity: 0.8;
+    }
+
+    .comet::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 3px;
+      background: linear-gradient(to left, rgba(255,255,255,0.8), transparent);
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    @keyframes fly {
+      0% { transform: translate(-10vw, -10vh) rotate(45deg); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translate(120vw, 120vh) rotate(45deg); opacity: 0; }
+    }
+
+    .c1 { top: 20%; left: -10%; animation-delay: 0s; }
+    .c2 { top: 50%; left: -20%; animation-delay: 1s; }
+    .c3 { top: 80%; left: -15%; animation-delay: 2.5s; }
+    .c4 { top: 30%; left: -25%; animation-delay: 3.5s; }
+    .c5 { top: 60%; left: -18%; animation-delay: 4.2s; }
+
+    /* ======== CAJA ======== */
+    .box {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 25px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 380px;
+      box-shadow: 0 6px 20px rgba(255, 150, 180, 0.35);
+      animation: fadeIn 1.2s ease-in-out, pop 1.5s ease;
+      z-index: 10;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.8); }
+      60% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    h2 {
+      color: #d14d79;
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.5;
+      color: #000; /* TEXTO NEGRO */
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      background: #ff82a9;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(255, 120, 150, 0.4);
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.06);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- COMETAS -->
+  <div class="comet c1"></div>
+  <div class="comet c2"></div>
+  <div class="comet c3"></div>
+  <div class="comet c4"></div>
+  <div class="comet c5"></div>
+
+  <div class="box">
+    <h2>Hoy pensé en ti… 💗</h2>
+    <p>
+      No sé exactamente cómo te fue hoy…  
+      pero quiero que este pequeño detalle  
+      haga tu día un poquito más bonito.
+    </p>
+
+    <a href="carta.html" class="btn">Continuemos 💞</a>
+  </div>
+
+</body>
+</html>
